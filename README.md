@@ -42,6 +42,10 @@
     <td>Low-level tinkering in C for an university project</td>
   </tr>
   <tr>
+    <td><b>🎮 ASCII_game</b></td>
+    <td>Top-down roguelike dungeon crawler built in C++ using Ncurses</td>
+  </tr>
+  <tr>
     <td><b>🍫 chocoTome</b></td>
     <td>An iteration of the Forkify app, created for an Udemy course</td>
   </tr>
