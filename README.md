@@ -38,23 +38,23 @@
  
 <table>
   <tr>
-    <td><b>⚙️ Assembler-hack</b></td>
+    <td><b>⚙️ <a href="https://github.com/AxelG02/Assembler-hack">Assembler-hack</a></b></td>
     <td>Low-level tinkering in C for an university project</td>
   </tr>
   <tr>
-    <td><b>🎮 ASCII_game</b></td>
+    <td><b>🎮 <a href="https://github.com/AxelG02/ASCII_game">ASCII_game</a></b></td>
     <td>Top-down roguelike dungeon crawler built in C++ using Ncurses</td>
   </tr>
   <tr>
-    <td><b>🍫 chocoTome</b></td>
+    <td><b>🍫 <a href="https://github.com/AxelG02/chocoTome">chocoTome</a></b></td>
     <td>An iteration of the Forkify app, created for an Udemy course</td>
   </tr>
   <tr>
-    <td><b>🍔 food-order-app</b></td>
+    <td><b>🍔 <a href="https://github.com/AxelG02/food-order-app">food-order-app</a></b></td>
     <td>Web mockup application for ordering food, created for an Udemy course</td>
   </tr>
   <tr>
-    <td><b>📺 pi-ani-dashboard</b></td>
+    <td><b>📺 <a href="https://github.com/AxelG02/pi-ani-dashboard">pi-ani-dashboard</a></b></td>
     <td>Self-hosted anime watchlist built in Go with SQLite and htmx, running on an Orange Pi</td>
   </tr>
 </table>
