@@ -53,6 +53,10 @@
     <td><b>🍔 food-order-app</b></td>
     <td>Web mockup application for ordering food, created for an Udemy course</td>
   </tr>
+  <tr>
+    <td><b>📺 pi-ani-dashboard</b></td>
+    <td>Self-hosted anime watchlist built in Go with SQLite and htmx, running on an Orange Pi</td>
+  </tr>
 </table>
 <hr/>
  
